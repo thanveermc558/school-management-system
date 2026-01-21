@@ -20,7 +20,7 @@ A Laravel-based school management system with quiz module for students.
 
 * Clone the repository
 ```bash
-git clone https://github.com/YOUR-USERNAME/school-management-system.git
+git clone https://github.com/thanveermc558/school-management-system.git
 cd school-management-system
 
 * Install dependencies
